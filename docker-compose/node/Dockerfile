@@ -1,4 +1,4 @@
-FROM debian:buster
+FROM debian:trixie
 
 RUN apt-get update -q && \
       DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
